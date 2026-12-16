@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Pipenv
+Pipfile.lock
+
+# Data (optional — remove if you WANT to commit sample data)
+data/*.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
