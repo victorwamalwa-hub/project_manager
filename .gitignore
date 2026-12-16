@@ -11,9 +11,8 @@ env/
 Pipfile.lock
 
 # Data (optional — remove if you WANT to commit sample data)
-data/*.json
 
 # IDE
 .vscode/
 .idea/
-.DS_Store
+.DS_Store!data/data.json

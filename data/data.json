@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": "d1a7b85c",
+      "title": "Alex",
+      "created_at": "2026-12-16T12:53:26.640038",
+      "projects": [
+        {
+          "id": "8a5a5aaf",
+          "title": "CLI Tool",
+          "created_at": "2026-12-16T12:53:26.955581",
+          "tasks": [
+            {
+              "id": "f194632d",
+              "title": "Implement add-task",
+              "completed": true,
+              "assignees": [],
+              "due_date": "2025-01-31",
+              "created_at": "2026-12-16T12:53:27.242358"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
